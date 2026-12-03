@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QUIZORA · 趣味测试</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23a855f7'/><text x='16' y='24' font-size='22' text-anchor='middle' fill='white' font-family='Georgia'>?</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <div class="intro" id="intro">
+    <div class="orb"></div>
+    <h1>QUIZORA</h1>
+    <p class="tag">发现你的隐藏人格</p>
+    <p class="desc">8 道直觉选择题，无需思考<br>凭第一感觉作答</p>
+    <button class="start" id="start">开始测试 →</button>
+  </div>
+  <div class="quiz" id="quiz" style="display:none">
+    <div class="progress"><div class="bar" id="bar"></div></div>
+    <div class="qnum" id="qnum">QUESTION 1 / 8</div>
+    <div class="question" id="question"></div>
+    <div class="answers" id="answers"></div>
+  </div>
+  <div class="result" id="result" style="display:none">
+    <div class="badge" id="badge"></div>
+    <h2 id="rTitle"></h2>
+    <p class="rsub" id="rSub"></p>
+    <p class="rdesc" id="rDesc"></p>
+    <div class="traits" id="traits"></div>
+    <button class="again" id="again">再测一次</button>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
